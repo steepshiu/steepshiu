@@ -1,16 +1,42 @@
-## Hi there 👋
+# Привіт, я Олександр Караченцев 👋
 
-<!--
-**steepshiu/steepshiu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Студент 1 курсу, спеціальність «Інженерія програмного забезпечення», група ЗІПЗ-26. Вчуся писати код, тестувати його та працювати з Git.
 
-Here are some ideas to get you started:
+## Про мене
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Навчаюсь у групі **ЗІПЗ-26**
+- 💻 Вивчаю C++, алгоритмізацію та веб-програмування
+- 🔭 Хочу стати інженером з автоматизації тестування на Python
+- 🌱 Зараз опановую Git, GitHub і Markdown
+
+## Технології
+
+| Технологія | Рівень |
+|------------|--------|
+| C++ | Вивчаю на курсі |
+| Git / GitHub | Початковий |
+| Markdown | Базовий |
+| Python | Планую вивчити |
+
+## Приклад коду
+
+```cpp
+#include <iostream>
+
+int main() {
+    std::cout << "Привіт, світе!" << std::endl;
+    return 0;
+}
+```
+
+## Цілі на найближчі роки
+
+1. Закінчити перший курс і закріпити основи C++
+2. Вивчити Python і написати перші автотести
+3. Зробити кілька навчальних проєктів і викласти їх на GitHub
+
+> Профіль створено як навчальну візитівку на курсі «Основи інженерії програмного забезпечення».
+
+## Зв'язок
+
+Пишіть через [GitHub](https://github.com/steepshiu).
